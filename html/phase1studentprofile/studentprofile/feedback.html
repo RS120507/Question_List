@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+</head>
+
+<body>
+    <header>
+
+        <h1>Feedback for Courses</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profilepage.html">Profile</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Submit Feedback</h1>
+            <form action="/submit" method="post">
+                <label for="name">Name:-</label>
+                <input type="text" id="name" name="name" placeholder="Your name "><br><br>
+                <label for="User name">User Name:-</label>
+                <input type="text" id="Username" name="Username " value="Reeti Singh"><br><br>
+                <textarea name="message" id="message" rows="4" cols="30" placeholder="Type your message"></textarea><br><br>
+                <h3>choose a fruit</h3>
+                <label for="fruit"></label>
+                <select name="fruit" id="fruit">
+                    <option value="apple">Apple</option>
+                    <option value="Banana">Banana</option>
+                    <option value="Orange">Orange</option>
+                    <option value="Mango">Mango</option>
+                </select><br><br>
+                <button type="submit">Submit</button>
+                <button type="reset">Rest</button>
+                <button type="button">Button</button>
+                <button disabled="disabled">Disabled</button>
+            </form>
+
+        </section>
+    </main>
+    <footer>
+        <address>
+            Contact: <a href="mailto:reeti@example.com">reeti@example.com</a>
+        </address>
+    </footer>
+
+</body>
+
+</html>
